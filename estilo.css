@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(83, 163, 255);
+    font: normal, 15pt arial ;
+    
+}
+header{
+    color: rgb(240, 236, 230);
+    text-align: center;
+
+}
+section{
+    background-color: aliceblue;
+    border-radius:15px ; /*o raio da borda para ficar arredondadas */
+    padding:15px ;/*colocar espaço*/
+    width: 500px; /*altura fixa*/
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.514);/*sombra em baixo,5px de deslocamento lateral, 5 px de descolocamento vertical e 10px de espalhamento*/
+    
+}
+div{
+    text-align: center;
+    padding: 8px;
+}
+footer{
+    color: aliceblue;
+    text-align: center;
+    font-style: italic;
+}
